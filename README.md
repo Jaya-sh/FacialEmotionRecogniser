@@ -50,9 +50,6 @@ Prerequisites
 Python 3.8+
 A working webcam
 The trained model file (.keras) placed in saved_model/
-Installation
-git clone https://github.com/Krishnagangwal/FacialEmotionRecogniser.git
-cd FacialEmotionRecogniser
 pip install -r requirements.txt
 The main dependencies are:
 
